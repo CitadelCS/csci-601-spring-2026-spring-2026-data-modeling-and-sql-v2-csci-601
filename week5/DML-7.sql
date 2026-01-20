@@ -1,0 +1,30 @@
+/*
+MySQL alias for columns
+SELECT 
+   [column_1 | expression] AS descriptive_name
+FROM table_name;
+
+To assign an alias to a column, you use the AS keyword followed by the alias. 
+If the alias contains spaces, you must quote it as the following:
+
+SELECT 
+   [column_1 | expression] AS `descriptive name`
+FROM 
+   table_name;
+*/
+
+SELECT CONCAT_WS(', ', lastName, firstname)
+FROM employees;
+
+SELECT CONCAT_WS(', ', lastName, firstname) AS `Full name`
+FROM employees;
+
+SELECT CONCAT_WS(', ', lastName, firstname) `Full name`
+FROM employees
+ORDER BY `Full name`;
+
+-- Table alias
+SELECT e.firstName, e.lastName
+FROM employees e
+ORDER BY e.firstName;
+    
