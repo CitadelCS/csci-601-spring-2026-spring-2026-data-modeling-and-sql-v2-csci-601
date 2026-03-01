@@ -96,3 +96,4 @@ CREATE TABLE book_loans (
                             CONSTRAINT chk_due_after_out
                                 CHECK (due_date >= date_out)
 );
+

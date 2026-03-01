@@ -32,3 +32,4 @@ INSERT INTO book_loans (book_id, branch_id, card_no, date_out, due_date) VALUES
                                                                              (1, 1, 1, '2026-02-01', '2026-02-15'),
                                                                              (2, 2, 2, '2026-02-05', '2026-02-19'),
                                                                              (3, 3, 3, '2026-02-10', '2026-02-24');
+
